@@ -14,7 +14,7 @@ The sample consists of two main components. The sample page is used to display a
 * Import export user information
 
 
-The sample supports up to 3 concurrent client connections. While the task itself can only execute one command at a time the commands are executed so fast that this should not be an issue. The refresh command may take longer but the response data is distributed to all seesions. The task and mappView visualization use an interface to communicate that can also be used to trigger functions external. The structure *ArUser* looks as follows:
+The sample supports up to 3 concurrent client connections. While the task itself can only execute one command at a time the commands are executed so fast that this should not be an issue. The refresh command may take longer but the response data is distributed to all seesions. The task uses a variable structure to communicate that can also be used to trigger functions external. The structure *ArUser* looks as follows:
 
 <table>
 

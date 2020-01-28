@@ -260,6 +260,11 @@ The sample generates the following list of error messages. All other error numbe
 <a name="Revision-History"></a>
 ## Revision History
 
+#### Version 0.7
+- Clear password field when user is created, password is changed, login or logout
+- Removed user anonymous from user list
+- Increased length of status message
+
 #### Version 0.6
 - Added message box before deleting user
 - Changed constant to avoid conflict with other samples

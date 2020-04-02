@@ -259,6 +259,9 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+#### Version 0.8
+- Add destroy user list to free up memory
+- Code cleanup
 
 #### Version 0.7
 - Clear password field when user is created, password is changed, login or logout

@@ -258,10 +258,10 @@ The sample generates the following list of error messages. All other error numbe
 | 50000 | ERR_PASSWORD_MISMATCH  | The two passwords "Password" and "PasswordRepeat" don't match  |
 | 50001 | ERR_USER_LIST_TOO_SHORT  | More users found than fit into user list  |
 | 50002 | ERR_ROLE_LIST_TOO_SHORT  | More roles found than fit into the role list  |
-| 50003 | ERR_DELETE_CURRENT_USER  | Logged in user can not be deleted  |
-| 50004 | ERR_RENAME_CURRENT_USER  | Logged in user can not be renamed  |
-| 50005 | ERR_USER_ROLE_NAME_SIZE  | Logged in user can not be renamed*  |
-| 50010 | ERR_TOO_MANY_CLIENTS  | More than 3 clients try to connect to user management  |
+| 50003 | ERR_DELETE_CURRENT_USER  | Logged in user cannot be deleted  |
+| 50004 | ERR_RENAME_CURRENT_USER  | Logged in user cannot be renamed  |
+| 50005 | ERR_USER_ROLE_NAME_SIZE  | Logged in user cannot be renamed*  |
+| 50010 | ERR_TOO_MANY_CLIENTS  | More than 3 clients try to connect to user management |
  
 <a name="Limitations"></a>
 ## Limitations

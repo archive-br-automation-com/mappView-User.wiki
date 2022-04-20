@@ -270,7 +270,7 @@ The sample generates the following list of error messages. All other error numbe
 <a name="Revision-History"></a>
 ## Revision History
 #### Version 1.0
-- Just bumped up version to stable V1
+- Fixed password is not created
 
 #### Version 0.8
 - Add destroy user list to free up memory

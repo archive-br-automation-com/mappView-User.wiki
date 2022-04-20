@@ -1,8 +1,18 @@
 ## Table of Contents
+* [Versions](#Versions)
 * [Description](#Description)
 * [Error numbers](#Errors)
 * [Limitations](#Limitations)
 * [Revision History](#Revision-History)
+
+<a name="Versions"></a>
+## Available Versions
+There are 4 versions available for the user management sample. Version 1.x uses the ArUser library to handle all activities. It does not require the mappUserX component and therefore no license. Version 2.x uses mappUserX as well as new user widgets. It uses less source code and allows for more detailed configuration but also requires a license. Both versions have an additional variant that supports RFID readers. Here is a list of all versions:
+
+* [Version 1 standard](https://github.com/br-automation-com/mappView-User) 
+* [Version 1 RFID](https://github.com/br-automation-com/mappView-User/tree/V1_RFID)
+* [Version 2 standard](https://github.com/br-automation-com/mappView-User/tree/V2_main) 
+* Version 2 RFID (TBD)
 
 <a name="Description"></a>
 ## Description
@@ -259,6 +269,9 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+#### Version 1.0
+- Just bumped up version to stable V1
+
 #### Version 0.8
 - Add destroy user list to free up memory
 - Code cleanup

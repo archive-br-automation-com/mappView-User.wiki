@@ -12,7 +12,7 @@ There are 4 versions available for the user management sample. Version 1.x uses 
 * [Version 1 standard](https://github.com/br-automation-com/mappView-User) 
 * [Version 1 RFID](https://github.com/br-automation-com/mappView-User/tree/V1_RFID)
 * [Version 2 standard](https://github.com/br-automation-com/mappView-User/tree/V2_main) 
-* Version 2 RFID (TBD)
+* Version 2 RFID (https://github.com/br-automation-com/mappView-User/tree/V2_RFID)
 
 <a name="Description"></a>
 ## Description
@@ -269,6 +269,9 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+#### Version 1.1
+- Fixed export path not connected to ArUser.PAR.FilePath in mappView
+
 #### Version 1.0
 - Fixed password is not created
 

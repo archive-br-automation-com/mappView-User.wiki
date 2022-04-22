@@ -12,7 +12,7 @@ There are 4 versions available for the user management sample. Version 1.x uses 
 * [Version 1 standard](https://github.com/br-automation-com/mappView-User) 
 * [Version 1 RFID](https://github.com/br-automation-com/mappView-User/tree/V1_RFID)
 * [Version 2 standard](https://github.com/br-automation-com/mappView-User/tree/V2_main) 
-* Version 2 RFID (https://github.com/br-automation-com/mappView-User/tree/V2_RFID)
+* [Version 2 RFID](https://github.com/br-automation-com/mappView-User/tree/V2_RFID)
 
 <a name="Description"></a>
 ## Description
